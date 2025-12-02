@@ -1,3 +1,2 @@
-ls for list files
-pwd for show location 
-df -h for disk usage
+top - process monitoring
+free -h --RAM usage
