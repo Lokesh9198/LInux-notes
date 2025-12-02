@@ -1,0 +1,3 @@
+ls for list files
+pwd for show location 
+df -h for disk usage
